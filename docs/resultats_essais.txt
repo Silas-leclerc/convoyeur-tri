@@ -1,0 +1,18 @@
+STruC++ Test Runner v1.0
+
+essais2.st
+  [PASS] R01 Demarrage
+  [PASS] R02 Tri et vidange
+  [PASS] R03 Arret urgence
+  [PASS] R04 Suivi conserve apres arret urgence
+  [PASS] R05 Verin 1 bloque
+  [PASS] R06 Codeur en panne
+  [PASS] R07 Bourrage
+  [PASS] R08 Bac plein
+  [PASS] R09 Mode manuel
+  [PASS] R10 Passage en manuel pendant la production
+  [PASS] R11 Verins sans effet hors manuel
+  [PASS] R12 Arret pendant le klaxon
+
+-----------------------------------------
+12 tests, 12 passed, 0 failed
