@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "name": "Convoyeur_Tri",
+    "type": "plc-project"
+  },
+  "data": {
+    "dataTypes": [],
+    "pous": [],
+    "configuration": {
+      "resource": {
+        "tasks": [
+          {
+            "name": "task0",
+            "triggering": "Cyclic",
+            "interval": "T#20ms",
+            "priority": 1
+          }
+        ],
+        "instances": [
+          {
+            "name": "instance0",
+            "program": "main",
+            "task": "task0"
+          }
+        ],
+        "globalVariables": []
+      }
+    },
+    "libraries": [],
+    "debugVariables": {
+      "global": [],
+      "pous": {
+        "main": [
+          "xMarche",
+          "xArret",
+          "xAU_OK",
+          "xAcquit",
+          "xModeManu",
+          "xManuTapis",
+          "xManuV1",
+          "xManuV2",
+          "xVideBacs",
+          "xPanneV1",
+          "xPanneCodeur",
+          "xPanneB1",
+          "iEtape",
+          "diMetal",
+          "diGrand",
+          "diPetit",
+          "diRejets",
+          "xBacPlein"
+        ]
+      }
+    }
+  }
+}
